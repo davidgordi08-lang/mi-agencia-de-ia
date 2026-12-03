@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reformas Nova | Reformas integrales e interiorismo en Madrid</title>
+  <meta name="description" content="Reformas integrales, cocinas, baños y diseño de interiores en Madrid. Pide tu presupuesto sin compromiso.">
+  <!--
+    ANTES DE PUBLICAR:
+    1. Sustituye "Reformas Nova", "34600000000", "+34 600 000 000" y "contacto@ejemplo.com".
+    2. Cambia las cifras, garantías, horarios y plazos por los reales.
+    3. Reemplaza las opiniones y proyectos de ejemplo por otros reales y autorizados.
+    4. Completa los textos legales y comprueba que las fotos cargan y encajan.
+  -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    if (window.tailwind) {
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+            colors: { tinta: '#17211f', arena: '#f6f3ee', cobre: '#b4532a', cobreOscuro: '#93401e' }
+          }
+        }
+      };
+    }
+  </script>
+  <style>
+    html { scroll-padding-top: 5rem; }
+    img { background: #d9d2c7; }
+    .campo { width:100%; border:1px solid #d6d3d1; border-radius:.75rem; padding:.75rem 1rem; background:#fff; font-size:1rem; outline:none; }
+    .campo:focus { border-color:#b4532a; box-shadow:0 0 0 3px rgba(180,83,42,.18); }
+    .campo[aria-invalid="true"] { border-color:#dc2626; }
+    .faq-panel { display:grid; grid-template-rows:0fr; visibility:hidden; transition:grid-template-rows .3s, visibility .3s; }
+    .faq-panel > div { overflow:hidden; }
+    .faq-panel.abierto { grid-template-rows:1fr; visibility:visible; }
+    dialog::backdrop { background:rgba(0,0,0,.6); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto !important; } * { transition:none !important; } }
+  </style>
+</head>
+<body class="font-sans bg-white text-tinta antialiased">
+
+  <!-- NAVBAR -->
+  <header class="fixed inset-x-0 top-0 z-40 bg-white/95 backdrop-blur border-b border-stone-200">
+    <nav class="max-w-7xl mx-auto px-5 h-20 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-2 font-extrabold text-lg">
+        <span class="w-10 h-10 rounded-xl bg-tinta text-white grid place-items-center"><i data-lucide="home" class="w-5 h-5"></i></span>
+        <span>Reformas <span class="text-cobre">Nova</span></span>
+      </a>
+      <div class="hidden lg:flex items-center gap-8 text-sm font-semibold text-stone-600">
+        <a href="#inicio" class="hover:text-cobre">Inicio</a>
+        <a href="#servicios" class="hover:text-cobre">Servicios</a>
+        <a href="#proyectos" class="hover:text-cobre">Proyectos</a>
+        <a href="#opiniones" class="hover:text-cobre">Opiniones</a>
+        <a href="#faq" class="hover:text-cobre">FAQ</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="#presupuesto" class="hidden sm:inline-flex bg-cobre hover:bg-cobreOscuro text-white text-sm font-bold px-5 py-3 rounded-xl transition">Pedir presupuesto</a>
+        <button id="menuBtn" type="button" class="lg:hidden p-3 rounded-xl border border-stone-200" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuMovil">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </nav>
+    <div id="menuMovil" class="hidden lg:hidden border-t border-stone-200 bg-white px-5 py-4">
+      <div class="flex flex-col font-semibold">
+        <a href="#inicio" class="py-3">Inicio</a>
+        <a href="#servicios" class="py-3">Servicios</a>
+        <a href="#proyectos" class="py-3">Proyectos</a>
+        <a href="#opiniones" class="py-3">Opiniones</a>
+        <a href="#faq" class="py-3">FAQ</a>
+        <a href="#presupuesto" class="mt-2 text-center bg-cobre text-white py-3 rounded-xl">Pedir presupuesto</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="pt-32 pb-20 bg-arena">
+      <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-7">
+          <p class="inline-flex items-center gap-2 text-sm font-bold text-cobre mb-5"><i data-lucide="map-pin" class="w-4 h-4"></i> Reformas e interiorismo en Madrid</p>
+          <h1 class="text-4xl sm:text-5xl xl:text-6xl font-extrabold leading-tight tracking-tight">Tu casa, reformada sin sorpresas ni quebraderos de cabeza</h1>
+          <p class="mt-6 text-lg text-stone-600 max-w-2xl">Diseñamos y ejecutamos tu reforma de principio a fin: un único interlocutor, presupuesto detallado por partidas y un calendario claro desde el primer día.</p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="#presupuesto" class="inline-flex justify-center items-center gap-2 bg-cobre hover:bg-cobreOscuro text-white font-bold px-7 py-4 rounded-xl transition">Pedir presupuesto <i data-lucide="arrow-right" class="w-5 h-5"></i></a>
+            <a href="https://wa.me/34600000000?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20reforma" target="_blank" rel="noopener" class="inline-flex justify-center items-center gap-2 border-2 border-tinta font-bold px-7 py-4 rounded-xl hover:bg-tinta hover:text-white transition"><i data-lucide="message-circle" class="w-5 h-5"></i> Escribir por WhatsApp</a>
+          </div>
+          <dl class="mt-10 grid grid-cols-3 gap-4 max-w-xl">
+            <div><dt class="text-2xl sm:text-3xl font-extrabold">12 años</dt><dd class="text-sm text-stone-600">de experiencia*</dd></div>
+            <div><dt class="text-2xl sm:text-3xl font-extrabold">350+</dt><dd class="text-sm text-stone-600">hogares reformados*</dd></div>
+            <div><dt class="text-2xl sm:text-3xl font-extrabold">2 años</dt><dd class="text-sm text-stone-600">de garantía*</dd></div>
+          </dl>
+          <p class="mt-2 text-xs text-stone-500">*Cifras de ejemplo, pendientes de confirmar.</p>
+          <img class="mt-8 w-full h-64 sm:h-80 object-cover rounded-3xl" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80" alt="Salón luminoso de diseño contemporáneo">
+        </div>
+
+        <!-- FORMULARIO -->
+        <div id="presupuesto" class="lg:col-span-5 bg-white rounded-3xl shadow-xl border border-stone-100 p-6 sm:p-8">
+          <h2 class="text-2xl font-extrabold">Pide tu presupuesto</h2>
+          <p class="text-sm text-stone-500 mt-2 mb-6">Sin compromiso. Cuéntanos qué tienes en mente.</p>
+          <form id="formulario" novalidate class="space-y-4">
+            <div>
+              <label for="nombre" class="block text-sm font-semibold mb-1">Nombre</label>
+              <input id="nombre" name="nombre" class="campo" autocomplete="name" aria-describedby="error-nombre">
+              <p id="error-nombre" class="hidden text-sm text-red-600 mt-1">Escribe tu nombre.</p>
+            </div>
+            <div>
+              <label for="telefono" class="block text-sm font-semibold mb-1">Teléfono</label>
+              <input id="telefono" name="telefono" type="tel" class="campo" autocomplete="tel" aria-describedby="error-telefono">
+              <p id="error-telefono" class="hidden text-sm text-red-600 mt-1">Introduce un teléfono válido (mínimo 9 cifras).</p>
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-semibold mb-1">Correo electrónico</label>
+              <input id="email" name="email" type="email" class="campo" autocomplete="email" aria-describedby="error-email">
+              <p id="error-email" class="hidden text-sm text-red-600 mt-1">Introduce un correo válido.</p>
+            </div>
+            <div>
+              <label for="servicio" class="block text-sm font-semibold mb-1">Tipo de reforma</label>
+              <select id="servicio" name="servicio" class="campo" aria-describedby="error-servicio">
+                <option value="">Selecciona una opción</option>
+                <option>Reforma integral</option>
+                <option>Cocina</option>
+                <option>Baño</option>
+                <option>Diseño de interiores</option>
+                <option>Local u oficina</option>
+                <option>Suelos y pintura</option>
+              </select>
+              <p id="error-servicio" class="hidden text-sm text-red-600 mt-1">Elige un tipo de reforma.</p>
+            </div>
+            <div>
+              <label for="mensaje" class="block text-sm font-semibold mb-1">Detalles (opcional)</label>
+              <textarea id="mensaje" name="mensaje" rows="3" class="campo" placeholder="Barrio, metros aproximados, fechas…"></textarea>
+            </div>
+            <div>
+              <label class="flex gap-3 text-sm text-stone-600">
+                <input id="privacidad" type="checkbox" class="mt-1 accent-orange-800" aria-describedby="error-privacidad">
+                <span>He leído la <button type="button" data-legal="privacidad" class="underline font-semibold">política de privacidad</button>.</span>
+              </label>
+              <p id="error-privacidad" class="hidden text-sm text-red-600 mt-1">Debes aceptar la política de privacidad.</p>
+            </div>
+            <button type="submit" class="w-full bg-tinta text-white font-bold py-4 rounded-xl hover:bg-black transition">Preparar mi solicitud</button>
+          </form>
+          <div id="confirmacion" class="hidden mt-5 rounded-2xl bg-green-50 border border-green-200 p-5" role="status">
+            <p class="font-bold text-green-900">¡Tu solicitud está lista!</p>
+            <p class="text-sm text-green-900 mt-1">Todavía no se ha enviado. Ábrela en WhatsApp y pulsa «Enviar».</p>
+            <a id="enviarWhatsapp" href="#" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-2 bg-green-700 text-white font-bold px-5 py-3 rounded-xl"><i data-lucide="send" class="w-4 h-4"></i> Enviar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="py-24">
+      <div class="max-w-7xl mx-auto px-5">
+        <div class="max-w-2xl mb-12">
+          <h2 class="text-3xl sm:text-4xl font-extrabold">Todo lo que tu espacio necesita</h2>
+          <p class="mt-4 text-stone-600">Coordinamos gremios, materiales y plazos para que tú solo tengas que tomar las decisiones importantes.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="p-8 rounded-3xl border border-stone-200 hover:shadow-lg transition flex flex-col">
+            <i data-lucide="hammer" class="w-8 h-8 text-cobre"></i>
+            <h3 class="mt-5 text-xl font-bold">Reforma integral</h3>
+            <p class="mt-3 text-stone-600 flex-1">Renueva tu vivienda completa con un solo equipo responsable, desde la demolición hasta la limpieza final.</p>
+            <a href="#presupuesto" data-servicio="Reforma integral" class="mt-6 font-bold text-cobre">Solicitar información →</a>
+          </article>
+          <article class="p-8 rounded-3xl border border-stone-200 hover:shadow-lg transition flex flex-col">
+            <i data-lucide="chef-hat" class="w-8 h-8 text-cobre"></i>
+            <h3 class="mt-5 text-xl font-bold">Cocinas</h3>
+            <p class="mt-3 text-stone-600 flex-1">Más almacenaje y una distribución cómoda para cocinar, con muebles a medida e instalaciones actualizadas.</p>
+            <a href="#presupuesto" data-servicio="Cocina" class="mt-6 font-bold text-cobre">Solicitar información →</a>
+          </article>
+          <article class="p-8 rounded-3xl border border-stone-200 hover:shadow-lg transition flex flex-col">
+            <i data-lucide="bath" class="w-8 h-8 text-cobre"></i>
+            <h3 class="mt-5 text-xl font-bold">Baños</h3>
+            <p class="mt-3 text-stone-600 flex-1">Baños seguros y fáciles de limpiar: cambio de bañera por ducha, fontanería y buena impermeabilización.</p>
+            <a href="#presupuesto" data-servicio="Baño" class="mt-6 font-bold text-cobre">Solicitar información →</a>
+          </article>
+          <article class="p-8 rounded-3xl border border-stone-200 hover:shadow-lg transition flex flex-col">
+            <i data-lucide="palette" class="w-8 h-8 text-cobre"></i>
+            <h3 class="mt-5 text-xl font-bold">Diseño de interiores</h3>
+            <p class="mt-3 text-stone-600 flex-1">Visualiza el resultado antes de empezar con propuestas de distribución, materiales, color e iluminación.</p>
+            <a href="#presupuesto" data-servicio="Diseño de interiores" class="mt-6 font-bold text-cobre">Solicitar información →</a>
+          </article>
+          <article class="p-8 rounded-3xl border border-stone-200 hover:shadow-lg transition flex flex-col">
+            <i data-lucide="store" class="w-8 h-8 text-cobre"></i>
+            <h3 class="mt-5 text-xl font-bold">Locales y oficinas</h3>
+            <p class="mt-3 text-stone-600 flex-1">Espacios que transmiten tu marca y se planifican para reducir el tiempo con la actividad parada.</p>
+            <a href="#presupuesto" data-servicio="Local u oficina" class="mt-6 font-bold text-cobre">Solicitar información →</a>
+          </article>
+          <article class="p-8 rounded-3xl border border-stone-200 hover:shadow-lg transition flex flex-col">
+            <i data-lucide="paint-roller" class="w-8 h-8 text-cobre"></i>
+            <h3 class="mt-5 text-xl font-bold">Suelos y pintura</h3>
+            <p class="mt-3 text-stone-600 flex-1">Un cambio visible sin grandes obras: tarima, suelo vinílico, alisado de paredes y pintura.</p>
+            <a href="#presupuesto" data-servicio="Suelos y pintura" class="mt-6 font-bold text-cobre">Solicitar información →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS Y PROCESO -->
+    <section id="proyectos" class="py-24 bg-arena">
+      <div class="max-w-7xl mx-auto px-5">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Ideas para tu próxima reforma</h2>
+        <p class="mt-4 mb-12 text-stone-600">Proyectos de ejemplo con fotografías ilustrativas.</p>
+        <div class="grid md:grid-cols-3 gap-6">
+          <figure class="bg-white rounded-3xl overflow-hidden">
+            <img loading="lazy" class="w-full aspect-[4/3] object-cover" src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80" alt="Cocina amplia y moderna">
+            <figcaption class="p-6"><h3 class="font-bold text-lg">Cocina abierta · Chamberí</h3><p class="text-stone-600 mt-2">Unir cocina y salón para ganar luz natural y una zona de reunión.</p></figcaption>
+          </figure>
+          <figure class="bg-white rounded-3xl overflow-hidden">
+            <img loading="lazy" class="w-full aspect-[4/3] object-cover" src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=80" alt="Baño renovado de tonos claros">
+            <figcaption class="p-6"><h3 class="font-bold text-lg">Baño sereno · Retiro</h3><p class="text-stone-600 mt-2">Ducha a ras de suelo, tonos claros y almacenaje integrado.</p></figcaption>
+          </figure>
+          <figure class="bg-white rounded-3xl overflow-hidden">
+            <img loading="lazy" class="w-full aspect-[4/3] object-cover" src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80" alt="Rincón de salón con butaca y decoración">
+            <figcaption class="p-6"><h3 class="font-bold text-lg">Salón cálido · Arganzuela</h3><p class="text-stone-600 mt-2">Nueva iluminación, materiales naturales y mobiliario proporcionado.</p></figcaption>
+          </figure>
+        </div>
+
+        <h3 class="text-2xl font-extrabold mt-20 mb-8">Cómo trabajamos</h3>
+        <ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <li class="bg-white rounded-2xl p-6"><span class="text-cobre font-extrabold text-2xl">01</span><h4 class="font-bold mt-3">Visita y escucha</h4><p class="text-sm text-stone-600 mt-2">Vemos el espacio, tomamos medidas y entendemos tus prioridades y presupuesto.</p></li>
+          <li class="bg-white rounded-2xl p-6"><span class="text-cobre font-extrabold text-2xl">02</span><h4 class="font-bold mt-3">Diseño y presupuesto</h4><p class="text-sm text-stone-600 mt-2">Recibes una propuesta con partidas, materiales y plazos por escrito.</p></li>
+          <li class="bg-white rounded-2xl p-6"><span class="text-cobre font-extrabold text-2xl">03</span><h4 class="font-bold mt-3">Obra coordinada</h4><p class="text-sm text-stone-600 mt-2">Un responsable supervisa los trabajos y te informa de cada avance.</p></li>
+          <li class="bg-white rounded-2xl p-6"><span class="text-cobre font-extrabold text-2xl">04</span><h4 class="font-bold mt-3">Entrega y garantía</h4><p class="text-sm text-stone-600 mt-2">Revisamos juntos el resultado, corregimos remates y entregamos la documentación.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- OPINIONES (EJEMPLOS) -->
+    <section id="opiniones" class="py-24">
+      <div class="max-w-7xl mx-auto px-5">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">Opiniones de clientes</h2>
+        <p class="mt-4 mb-12 inline-block bg-amber-100 text-amber-900 text-sm font-semibold px-4 py-2 rounded-lg">Textos de muestra: no son opiniones reales. Sustituir antes de publicar.</p>
+        <div class="grid md:grid-cols-3 gap-6">
+          <blockquote class="rounded-3xl border-2 border-dashed border-stone-300 p-7">
+            <span class="text-xs font-bold uppercase text-amber-800">Ejemplo</span>
+            <p class="text-amber-500 text-xl my-3" aria-label="5 de 5 estrellas">★★★★★</p>
+            <p class="text-stone-700">«Nos explicaron cada partida antes de empezar y la cocina quedó tal como la vimos en el diseño.»</p>
+            <footer class="mt-5 text-sm font-bold">Nombre del cliente · Propietaria en Chamberí</footer>
+          </blockquote>
+          <blockquote class="rounded-3xl border-2 border-dashed border-stone-300 p-7">
+            <span class="text-xs font-bold uppercase text-amber-800">Ejemplo</span>
+            <p class="text-amber-500 text-xl my-3" aria-label="5 de 5 estrellas">★★★★★</p>
+            <p class="text-stone-700">«Cambiaron la bañera por ducha cuidando mucho la limpieza de las zonas comunes.»</p>
+            <footer class="mt-5 text-sm font-bold">Nombre del cliente · Vecino de Retiro</footer>
+          </blockquote>
+          <blockquote class="rounded-3xl border-2 border-dashed border-stone-300 p-7">
+            <span class="text-xs font-bold uppercase text-amber-800">Ejemplo</span>
+            <p class="text-amber-500 text-xl my-3" aria-label="4 de 5 estrellas">★★★★☆</p>
+            <p class="text-stone-700">«Hubo un retraso con un material, pero nos avisaron pronto y propusieron una solución.»</p>
+            <footer class="mt-5 text-sm font-bold">Nombre del cliente · Comerciante en Arganzuela</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-24 bg-arena">
+      <div class="max-w-3xl mx-auto px-5">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-10">Preguntas frecuentes</h2>
+        <div class="space-y-3">
+          <div class="bg-white rounded-2xl">
+            <button type="button" class="faq-btn w-full flex justify-between items-center gap-4 text-left font-bold p-5" aria-expanded="false" aria-controls="r1">¿Cuánto cuesta una reforma?<span class="signo text-2xl text-cobre">+</span></button>
+            <div id="r1" class="faq-panel"><div><p class="px-5 pb-5 text-stone-600">Depende de los metros, el estado de las instalaciones y las calidades. Tras la visita preparamos un presupuesto desglosado para que puedas ajustar partidas.</p></div></div>
+          </div>
+          <div class="bg-white rounded-2xl">
+            <button type="button" class="faq-btn w-full flex justify-between items-center gap-4 text-left font-bold p-5" aria-expanded="false" aria-controls="r2">¿El presupuesto me compromete a algo?<span class="signo text-2xl text-cobre">+</span></button>
+            <div id="r2" class="faq-panel"><div><p class="px-5 pb-5 text-stone-600">No. Puedes revisarlo con calma, preguntar y decidir. La obra solo empieza si lo aceptas por escrito.</p></div></div>
+          </div>
+          <div class="bg-white rounded-2xl">
+            <button type="button" class="faq-btn w-full flex justify-between items-center gap-4 text-left font-bold p-5" aria-expanded="false" aria-controls="r3">¿Cuánto tarda la obra?<span class="signo text-2xl text-cobre">+</span></button>
+            <div id="r3" class="faq-panel"><div><p class="px-5 pb-5 text-stone-600">Como orientación, un baño puede requerir de una a tres semanas y una vivienda completa varios meses. El calendario concreto se fija en tu propuesta.</p></div></div>
+          </div>
+          <div class="bg-white rounded-2xl">
+            <button type="button" class="faq-btn w-full flex justify-between items-center gap-4 text-left font-bold p-5" aria-expanded="false" aria-controls="r4">¿Qué garantía tienen los trabajos?<span class="signo text-2xl text-cobre">+</span></button>
+            <div id="r4" class="faq-panel"><div><p class="px-5 pb-5 text-stone-600">La cobertura y su duración se detallan en el contrato, además de las garantías legales y las de los fabricantes que correspondan.</p></div></div>
+          </div>
+          <div class="bg-white rounded-2xl">
+            <button type="button" class="faq-btn w-full flex justify-between items-center gap-4 text-left font-bold p-5" aria-expanded="false" aria-controls="r5">¿Necesito licencia para reformar?<span class="signo text-2xl text-cobre">+</span></button>
+            <div id="r5" class="faq-panel"><div><p class="px-5 pb-5 text-stone-600">Según el alcance de la obra, puede hacer falta una declaración responsable o una licencia municipal. Lo revisamos contigo antes de empezar.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="py-20 px-5">
+      <div class="max-w-5xl mx-auto rounded-3xl bg-tinta text-white text-center px-6 py-14">
+        <h2 class="text-3xl sm:text-4xl font-extrabold">¿Empezamos a dar forma a tu idea?</h2>
+        <p class="mt-4 text-stone-300">Cuéntanos qué quieres cambiar y te orientamos sin compromiso.</p>
+        <a href="#presupuesto" class="mt-8 inline-flex bg-cobre hover:bg-cobreOscuro font-bold px-8 py-4 rounded-xl transition">Pedir presupuesto</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-stone-200 pt-14 pb-28">
+    <div class="max-w-7xl mx-auto px-5 grid sm:grid-cols-2 lg:grid-cols-4 gap-10 text-sm text-stone-600">
+      <div><p class="font-extrabold text-lg text-tinta">Reformas Nova</p><p class="mt-3">Reformas integrales y diseño de interiores en Madrid, España.</p></div>
+      <div>
+        <p class="font-bold text-tinta mb-3">Contacto</p>
+        <p><a href="tel:+34600000000" class="hover:text-cobre">+34 600 000 000</a></p>
+        <p class="mt-2 break-all"><a href="mailto:contacto@ejemplo.com" class="hover:text-cobre">contacto@ejemplo.com</a></p>
+        <p class="mt-2">Madrid, España</p>
+      </div>
+      <div><p class="font-bold text-tinta mb-3">Horario</p><p>Lunes a viernes: 9:00–19:00</p><p class="mt-2">Sábados: con cita previa</p><p class="mt-2">Domingos: cerrado</p></div>
+      <div class="flex flex-col items-start gap-2">
+        <p class="font-bold text-tinta mb-1">Legal</p>
+        <button type="button" data-legal="aviso" class="hover:text-cobre">Aviso legal</button>
+        <button type="button" data-legal="privacidad" class="hover:text-cobre">Política de privacidad</button>
+        <button type="button" data-legal="cookies" class="hover:text-cobre">Cookies</button>
+      </div>
+    </div>
+    <p class="max-w-7xl mx-auto px-5 mt-10 text-xs text-stone-500">© <span id="anio">2026</span> Reformas Nova. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- MODAL LEGAL -->
+  <dialog id="modal" class="rounded-2xl p-7 w-[92%] max-w-lg" aria-labelledby="modalTitulo">
+    <h2 id="modalTitulo" class="text-xl font-extrabold"></h2>
+    <p id="modalTexto" class="mt-4 text-stone-600 text-sm leading-relaxed"></p>
+    <form method="dialog" class="mt-6 text-right"><button class="bg-tinta text-white font-bold px-5 py-3 rounded-xl">Cerrar</button></form>
+  </dialog>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a href="https://wa.me/34600000000?text=Hola%2C%20quiero%20pedir%20un%20presupuesto" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp" class="fixed bottom-5 right-5 z-30 w-14 h-14 rounded-full bg-[#25D366] text-white grid place-items-center shadow-xl hover:scale-110 transition">
+    <i data-lucide="message-circle" class="w-7 h-7"></i>
+  </a>
+
+  <script>
+    if (window.lucide) lucide.createIcons();
+    document.getElementById('anio').textContent = new Date().getFullYear();
+
+    // Menú móvil
+    const menuBtn = document.getElementById('menuBtn');
+    const menu = document.getElementById('menuMovil');
+    function cambiarMenu(abrir) {
+      menu.classList.toggle('hidden', !abrir);
+      menuBtn.setAttribute('aria-expanded', String(abrir));
+      menuBtn.setAttribute('aria-label', abrir ? 'Cerrar menú' : 'Abrir menú');
+    }
+    menuBtn.addEventListener('click', () => cambiarMenu(menu.classList.contains('hidden')));
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => cambiarMenu(false)));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') cambiarMenu(false); });
+
+    // Preselección de servicio
+    document.querySelectorAll('[data-servicio]').forEach(enlace => {
+      enlace.addEventListener('click', () => {
+        document.getElementById('servicio').value = enlace.dataset.servicio;
+        document.getElementById('confirmacion').classList.add('hidden');
+      });
+    });
+
+    // Formulario
+    const form = document.getElementById('formulario');
+    const confirmacion = document.getElementById('confirmacion');
+    const reglas = {
+      nombre: el => el.value.trim().length >= 2,
+      telefono: el => /^\+?[\d\s-]+$/.test(el.value.trim()) && el.value.replace(/\D/g, '').length >= 9,
+      email: el => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(el.value.trim()),
+      servicio: el => el.value !== '',
+      privacidad: el => el.checked
+    };
+    function validar(id) {
+      const el = document.getElementById(id);
+      const valido = reglas[id](el);
+      el.setAttribute('aria-invalid', String(!valido));
+      document.getElementById('error-' + id).classList.toggle('hidden', valido);
+      return valido;
+    }
+    Object.keys(reglas).forEach(id => {
+      document.getElementById(id).addEventListener('change', () => validar(id));
+    });
+    form.addEventListener('input', () => confirmacion.classList.add('hidden'));
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const fallos = Object.keys(reglas).filter(id => !validar(id));
+      if (fallos.length) {
+        confirmacion.classList.add('hidden');
+        document.getElementById(fallos[0]).focus();
+        return;
+      }
+      const valor = id => document.getElementById(id).value.trim();
+      const texto = [
+        'Hola, quiero pedir un presupuesto.',
+        'Nombre: ' + valor('nombre'),
+        'Teléfono: ' + valor('telefono'),
+        'Correo: ' + valor('email'),
+        'Servicio: ' + valor('servicio'),
+        'Detalles: ' + (valor('mensaje') || 'Sin detalles')
+      ].join('\n');
+      document.getElementById('enviarWhatsapp').href = 'https://wa.me/34600000000?text=' + encodeURIComponent(texto);
+      confirmacion.classList.remove('hidden');
+      confirmacion.scrollIntoView({ block: 'nearest' });
+    });
+
+    // Acordeón FAQ
+    const botonesFaq = document.querySelectorAll('.faq-btn');
+    botonesFaq.forEach(boton => {
+      boton.addEventListener('click', () => {
+        const abrir = boton.getAttribute('aria-expanded') !== 'true';
+        botonesFaq.forEach(b => {
+          const activo = b === boton && abrir;
+          b.setAttribute('aria-expanded', String(activo));
+          b.querySelector('.signo').textContent = activo ? '−' : '+';
+          document.getElementById(b.getAttribute('aria-controls')).classList.toggle('abierto', activo);
+        });
+      });
+    });
+
+    // Modal legal
+    const legales = {
+      aviso: ['Aviso legal', 'Página de demostración. Antes de publicarla deben indicarse el titular, NIF, domicilio, datos registrales si proceden y condiciones de uso.'],
+      privacidad: ['Política de privacidad', 'El formulario no guarda datos en esta página: prepara un mensaje que tú decides enviar por WhatsApp. Antes de publicar deben indicarse el responsable, la finalidad, la base jurídica, los plazos de conservación y cómo ejercer los derechos.'],
+      cookies: ['Cookies', 'Esta página no crea cookies propias. Carga recursos de terceros (Tailwind, Lucide, Google Fonts y Unsplash), que deben revisarse antes de publicar.']
+    };
+    const modal = document.getElementById('modal');
+    document.querySelectorAll('[data-legal]').forEach(boton => {
+      boton.addEventListener('click', () => {
+        const [titulo, texto] = legales[boton.dataset.legal];
+        document.getElementById('modalTitulo').textContent = titulo;
+        document.getElementById('modalTexto').textContent = texto;
+        modal.showModal();
+      });
+    });
+    modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
+  </script>
+</body>
+</html>
